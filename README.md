@@ -21,8 +21,9 @@ MeiloX 第三方音源插件：内容（首页/发现/搜索/歌单/歌词）来
 ## 说明
 
 - 播放数据来自 GD 音乐台（music.gdstudio.xyz），许可 CC BY-NC 4.0，仅供学习交流，**禁止商用**。
+- VIP 歌曲：GD 网易源拿不到直链时，自动按歌名+歌手在酷我/酷狗/咪咕/QQ 源匹配播放（v1.2.1）。
 - API 有频率限制（约 5 分钟 50 次请求），请勿批量下载。
 - 音乐内容版权归网易云音乐及相关权利人所有。
 - 歌单收藏保存在插件本地存储（随音源卸载清除）。
-- 包 ID：`org.meilox.source.netease.gd`，provider：`netease-gd`，版本 1.2.0。
+- 包 ID：`org.meilox.source.netease.gd`，provider：`netease-gd`，版本 1.2.1。
 - 注：账号登录与手机号绑定功能已随改包移除。
